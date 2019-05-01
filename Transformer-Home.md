@@ -2,6 +2,6 @@
 
 Rest API with Get,Delete,put.
 
-## Transformer  Get [Api](https://github.com/Frank968/Transformer/wiki/Transformer-Get)
-## Delete
-## Put
+## Transformer  API[Get ](https://github.com/Frank968/Transformer/wiki/Transformer-Get)
+## Transformer  API[Delete](https://github.com/Frank968/Transformer/wiki/Transformer-Get)
+## Transformer  API[Put](https://github.com/Frank968/Transformer/wiki/Transformer-Get)
